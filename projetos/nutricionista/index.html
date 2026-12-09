@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutri Ana Ribeiro | Nutricionista</title>
+  <meta name="description" content="Nutricionista com atendimento presencial e online. Acompanhamento nutricional personalizado, sem dietas restritivas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    Projeto demonstrativo de portfólio · <a href="../../index.html">← Voltar ao portfólio</a>
+  </div>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">Ana Ribeiro <span>Nutricionista</span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato" class="btn btn--small">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 1. PÁGINA INICIAL: apresentação + chamada para agendamento ========== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="tag">🌿 Atendimento presencial e online</span>
+          <h1>Alimentação saudável <em>sem dietas</em> impossíveis</h1>
+          <p>
+            Sou a Ana Ribeiro, nutricionista. Ajudo você a ter mais saúde, energia e uma
+            relação leve com a comida, com um plano feito para a sua rotina.
+          </p>
+          <div class="hero__buttons">
+            <a href="#contato" class="btn">Agendar minha consulta</a>
+            <a href="#servicos" class="btn btn--outline">Conhecer os serviços</a>
+          </div>
+          <p class="hero__crn">CRN-0 00000</p>
+        </div>
+
+        <!-- Troque pela foto da profissional:
+             <img src="img/foto.jpg" alt="Nutricionista Ana Ribeiro" class="hero__photo"> -->
+        <div class="hero__photo hero__photo--placeholder" aria-hidden="true">
+          <span>🥗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. SOBRE MIM ========== -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__intro">
+          <span class="eyebrow">Sobre mim</span>
+          <h2>Cuidado de verdade, do jeito que você vive</h2>
+          <p>
+            Acredito que comer bem não precisa ser complicado nem sofrido. Meu trabalho é
+            entender a sua rotina, seus gostos e seus objetivos para construir, junto com
+            você, mudanças que cabem no seu dia a dia e se mantêm a longo prazo.
+          </p>
+        </div>
+
+        <div class="about__cards">
+          <div class="about__card">
+            <span class="about__icon">🎓</span>
+            <h3>Formação</h3>
+            <p>Graduada em Nutrição pela Universidade Exemplo, com mais de 8 anos de atuação clínica.</p>
+          </div>
+          <div class="about__card">
+            <span class="about__icon">📚</span>
+            <h3>Especializações</h3>
+            <p>Pós-graduação em Nutrição Clínica Funcional e em Nutrição Esportiva.</p>
+          </div>
+          <div class="about__card">
+            <span class="about__icon">💚</span>
+            <h3>Abordagem</h3>
+            <p>Atendimento humanizado, comportamental e sem terrorismo nutricional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. SERVIÇOS ========== -->
+    <section class="section section--soft" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Serviços</span>
+          <h2>Como posso te ajudar</h2>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <span class="service__icon">🏥</span>
+            <h3>Consulta presencial</h3>
+            <p>Avaliação completa no consultório, com medidas, bioimpedância e plano alimentar personalizado.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon">💻</span>
+            <h3>Consulta online</h3>
+            <p>O mesmo cuidado do presencial, por videochamada, de qualquer lugar do Brasil.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon">📈</span>
+            <h3>Acompanhamento nutricional</h3>
+            <p>Retornos periódicos e suporte pelo WhatsApp para ajustar o plano e manter a motivação.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon">⚖️</span>
+            <h3>Emagrecimento saudável</h3>
+            <p>Perda de peso sem dietas restritivas, respeitando seu corpo e sua rotina.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon">🏃‍♀️</span>
+            <h3>Nutrição esportiva</h3>
+            <p>Alimentação para melhorar o desempenho, ganhar massa muscular e acelerar a recuperação.</p>
+          </article>
+          <article class="service">
+            <span class="service__icon">🩺</span>
+            <h3>Saúde e prevenção</h3>
+            <p>Apoio nutricional para diabetes, colesterol, hipertensão e saúde intestinal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. COMO FUNCIONA O ATENDIMENTO ========== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Passo a passo</span>
+          <h2>Como funciona o atendimento</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__number">01</span>
+            <h3>Agendamento</h3>
+            <p>Você me chama no WhatsApp e escolhemos o melhor dia e horário.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">02</span>
+            <h3>Primeira consulta</h3>
+            <p>Conversamos sobre sua história, rotina, exames e objetivos.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">03</span>
+            <h3>Plano personalizado</h3>
+            <p>Você recebe seu plano alimentar, com receitas e orientações práticas.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">04</span>
+            <h3>Acompanhamento</h3>
+            <p>Retornos para avaliar os resultados e ajustar o que for preciso.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 5. DEPOIMENTOS ========== -->
+    <section class="section section--green" id="depoimentos">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--light">Depoimentos</span>
+          <h2>O que dizem as pacientes</h2>
+        </div>
+
+        <!-- Depoimentos de exemplo. No site real, use relatos autorizados pelos pacientes. -->
+        <div class="testimonials">
+          <blockquote class="testimonial">
+            <p>"Pela primeira vez consegui seguir um plano sem passar fome. Perdi peso e ganhei muita disposição."</p>
+            <cite>— Paciente exemplo</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"A consulta online foi tão completa quanto a presencial. Atendimento atencioso e cheio de dicas práticas."</p>
+            <cite>— Paciente exemplo</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Melhorei meus exames e aprendi a comer melhor sem cortar o que eu gosto. Recomendo demais!"</p>
+            <cite>— Paciente exemplo</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. DÚVIDAS FREQUENTES ========== -->
+    <section class="section" id="duvidas">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Perguntas que sempre recebo</h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Quanto tempo dura a consulta?</summary>
+            <p>A primeira consulta dura cerca de 1 hora. Os retornos duram em média 40 minutos.</p>
+          </details>
+          <details>
+            <summary>A consulta online funciona tão bem quanto a presencial?</summary>
+            <p>Sim. Fazemos toda a avaliação por videochamada e você recebe o plano alimentar pelo aplicativo ou por e-mail.</p>
+          </details>
+          <details>
+            <summary>Preciso levar exames na primeira consulta?</summary>
+            <p>Se tiver exames recentes (dos últimos 6 meses), leve. Se não tiver, posso solicitar os que forem necessários.</p>
+          </details>
+          <details>
+            <summary>Vou ter que cortar tudo o que eu gosto?</summary>
+            <p>Não! O plano é montado a partir dos seus gostos e da sua rotina. A ideia é equilíbrio, não proibição.</p>
+          </details>
+          <details>
+            <summary>Atende por convênio?</summary>
+            <p>O atendimento é particular, mas emito recibo para você solicitar reembolso ao seu plano de saúde.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. CONTATO (WhatsApp) + 8. REDES SOCIAIS ========== -->
+    <section class="section section--soft" id="contato">
+      <div class="container contact">
+        <span class="eyebrow">Vamos começar?</span>
+        <h2>Agende sua consulta</h2>
+        <p>Dê o primeiro passo para uma alimentação mais leve e saudável. Me chame no WhatsApp!</p>
+
+        <!-- Troque 5500000000000 pelo número real com DDI e DDD -->
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Ana!%20Gostaria%20de%20agendar%20uma%20consulta."
+           class="btn btn--whatsapp" target="_blank" rel="noopener">💬 Agendar pelo WhatsApp</a>
+
+        <div class="contact__info">
+          <p>📍 Rua Exemplo, 321 · Sala 5 · Sua Cidade</p>
+          <p>🕒 Segunda a sexta, 8h às 18h</p>
+        </div>
+
+        <!-- Redes sociais: troque os links pelos perfis reais -->
+        <div class="social">
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="mailto:contato@exemplo.com" aria-label="E-mail">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="ano"></span> Ana Ribeiro · Nutricionista · CRN-0 00000</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5500000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
