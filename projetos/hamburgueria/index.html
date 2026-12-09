@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasa Burger | Hamburgueria Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    Projeto demonstrativo de portfólio · <a href="../../index.html">← Voltar ao portfólio</a>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">🔥 BRASA<span>BURGER</span></a>
+      <a href="#cardapio" class="btn btn--small">Ver cardápio</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div>
+        <span class="badge">Delivery e retirada</span>
+        <h1>Hambúrguer artesanal <span>na brasa</span></h1>
+        <p>Blend de 180g, pão brioche feito na casa e muito sabor. Peça agora pelo WhatsApp!</p>
+        <a href="#cardapio" class="btn">Fazer pedido</a>
+      </div>
+      <div class="hero__emoji" aria-hidden="true">🍔</div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section class="section" id="cardapio">
+    <div class="container">
+      <h2 class="title">Cardápio</h2>
+
+      <!-- Botões de filtro. O data-categoria é lido pelo JavaScript -->
+      <div class="filters">
+        <button class="filter active" data-categoria="todos">Todos</button>
+        <button class="filter" data-categoria="burger">Burgers</button>
+        <button class="filter" data-categoria="porcao">Porções</button>
+        <button class="filter" data-categoria="bebida">Bebidas</button>
+      </div>
+
+      <!-- Os itens são criados pelo JavaScript (script.js) -->
+      <div class="menu" id="menu"></div>
+    </div>
+  </section>
+
+  <!-- INFORMAÇÕES -->
+  <section class="section section--info">
+    <div class="container info">
+      <div class="info__item">
+        <span>🕒</span>
+        <h3>Horário</h3>
+        <p>Terça a domingo<br>18h às 23h30</p>
+      </div>
+      <div class="info__item">
+        <span>🛵</span>
+        <h3>Delivery</h3>
+        <p>Entregamos em toda a cidade<br>Taxa a partir de R$ 5</p>
+      </div>
+      <div class="info__item">
+        <span>📍</span>
+        <h3>Endereço</h3>
+        <p>Av. Exemplo, 456<br>Sua Cidade</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© Brasa Burger · Feito com 🔥</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

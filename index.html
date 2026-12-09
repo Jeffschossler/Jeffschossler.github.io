@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Essa linha faz o site se adaptar a telas de celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeferson Schossler | Desenvolvedor Web Freelancer</title>
+  <meta name="description" content="Criação de sites, landing pages e manutenção para pequenos negócios.">
+
+  <!-- Fonte do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO / MENU ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">Jeferson Schossler</a>
+
+      <!-- Botão que aparece só no celular -->
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Como trabalho</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="btn btn--small">Fale comigo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO (primeira seção) ========== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="tag">Disponível para novos projetos</span>
+          <h1>Sites que trazem <span class="gradient-text">clientes</span> para o seu negócio</h1>
+          <p>
+            Olá! Sou <strong>Jeferson Schossler</strong>, desenvolvedor web. Crio sites rápidos,
+            bonitos e que funcionam bem no celular, para pequenos negócios e profissionais
+            que querem aparecer na internet.
+          </p>
+          <div class="hero__buttons">
+            <a href="#projetos" class="btn">Ver projetos</a>
+            <a href="#contato" class="btn btn--outline">Pedir orçamento</a>
+          </div>
+        </div>
+
+        <!-- "Janela de código" decorativa -->
+        <div class="hero__code" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-window__bar"><i></i><i></i><i></i></div>
+<pre><code><span class="c-key">const</span> <span class="c-var">projeto</span> = {
+  cliente: <span class="c-str">"Seu negócio"</span>,
+  site: <span class="c-str">"rápido e responsivo"</span>,
+  objetivo: <span class="c-str">"mais clientes"</span>,
+  prazo: <span class="c-str">"combinado e cumprido"</span>
+};
+
+<span class="c-fn">entregar</span>(projeto); <span class="c-com">// ✔</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <h2 class="section__title">O que eu faço</h2>
+        <p class="section__subtitle">Soluções sob medida para colocar seu negócio na internet.</p>
+
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <div class="card__icon">🚀</div>
+            <h3>Landing Pages</h3>
+            <p>Uma página focada em vender um produto ou serviço, com botão direto para o WhatsApp.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🏢</div>
+            <h3>Sites Institucionais</h3>
+            <p>Site completo com sobre, serviços, galeria e contato para a sua empresa.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">📱</div>
+            <h3>Design Responsivo</h3>
+            <p>Seu site funcionando perfeitamente no celular, tablet e computador.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🔧</div>
+            <h3>Ajustes e Manutenção</h3>
+            <p>Correções, melhorias e atualizações em sites que você já tem.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETOS ========== -->
+    <section class="section section--alt" id="projetos">
+      <div class="container">
+        <h2 class="section__title">Projetos</h2>
+        <p class="section__subtitle">Alguns sites que desenvolvi. Clique para ver funcionando.</p>
+
+        <div class="grid grid--3">
+          <!-- Projeto 1 -->
+          <article class="project reveal">
+            <a href="projetos/barbearia/index.html" class="project__preview project__preview--barber">
+              <span>✂️ Navalha de Ouro</span>
+            </a>
+            <div class="project__body">
+              <h3>Barbearia Navalha de Ouro</h3>
+              <p>Site para barbearia com serviços, preços, horários e agendamento pelo WhatsApp.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>Responsivo</li>
+              </ul>
+              <a href="projetos/barbearia/index.html" class="link">Ver projeto →</a>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project reveal">
+            <a href="projetos/hamburgueria/index.html" class="project__preview project__preview--burger">
+              <span>🍔 Brasa Burger</span>
+            </a>
+            <div class="project__body">
+              <h3>Hamburgueria Brasa Burger</h3>
+              <p>Cardápio digital com filtro por categoria e pedido direto pelo WhatsApp.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <a href="projetos/hamburgueria/index.html" class="link">Ver projeto →</a>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project reveal">
+            <a href="projetos/clinica/index.html" class="project__preview project__preview--clinic">
+              <span>🦷 Sorriso Pleno</span>
+            </a>
+            <div class="project__body">
+              <h3>Clínica Sorriso Pleno</h3>
+              <p>Site institucional para clínica odontológica com perguntas frequentes e formulário.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <a href="projetos/clinica/index.html" class="link">Ver projeto →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESSO ========== -->
+    <section class="section" id="processo">
+      <div class="container">
+        <h2 class="section__title">Como eu trabalho</h2>
+        <p class="section__subtitle">Um processo simples e transparente, do primeiro contato até o site no ar.</p>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__number">1</span>
+            <h3>Conversa</h3>
+            <p>Entendo o seu negócio, seus clientes e o que você precisa.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">2</span>
+            <h3>Proposta</h3>
+            <p>Envio orçamento e prazo claros, sem surpresas.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">3</span>
+            <h3>Desenvolvimento</h3>
+            <p>Construo o site e mostro o andamento para você aprovar.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">4</span>
+            <h3>Entrega</h3>
+            <p>Publico o site e dou suporte após a entrega.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="section section--alt" id="sobre">
+      <div class="container about">
+        <div class="about__photo reveal">
+          <!-- Troque pelo caminho da sua foto, ex: <img src="img/minha-foto.jpg" alt="Seu Nome"> -->
+          <div class="photo-placeholder" aria-hidden="true">💻</div>
+        </div>
+        <div class="about__text reveal">
+          <h2 class="section__title section__title--left">Sobre mim</h2>
+          <p>
+            Sou desenvolvedor web e gosto de transformar ideias em sites que realmente
+            ajudam negócios a crescer. Tenho formação em desenvolvimento front-end,
+            WordPress e JavaScript, e estou sempre estudando novas tecnologias.
+          </p>
+          <p>
+            Meu foco é entregar sites bem feitos, com prazo cumprido e comunicação clara
+            durante todo o projeto.
+          </p>
+
+          <h3 class="skills__title">Tecnologias</h3>
+          <ul class="tags tags--big">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>WordPress</li>
+            <li>PHP</li><li>Git</li><li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="section contact" id="contato">
+      <div class="container contact__inner reveal">
+        <h2 class="section__title">Vamos criar o seu site?</h2>
+        <p class="section__subtitle">Me chame para conversar. O orçamento é gratuito e sem compromisso.</p>
+        <div class="contact__buttons">
+          <!-- Troque 5500000000000 pelo seu número com DDI e DDD, ex: 5551999998888 -->
+          <a href="https://wa.me/5554999536831?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento."
+             class="btn btn--whatsapp" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+          <!-- O "mailto:" antes do endereço faz o botão abrir o programa de e-mail -->
+          <a href="mailto:jefersonschossler90@gmail.com" class="btn btn--outline">✉️ Enviar e-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="ano"></span> Jeferson Schossler. Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

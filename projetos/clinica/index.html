@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorriso Pleno | Clínica Odontológica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    Projeto demonstrativo de portfólio · <a href="../../index.html">← Voltar ao portfólio</a>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">🦷 Sorriso<span>Pleno</span></a>
+      <nav class="nav">
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato" class="btn btn--small">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div>
+        <h1>Cuidamos do seu sorriso com <span>carinho e tecnologia</span></h1>
+        <p>Atendimento humanizado para toda a família, com equipamentos modernos e profissionais especializados.</p>
+        <div class="hero__buttons">
+          <a href="#contato" class="btn">Agendar avaliação</a>
+          <a href="#tratamentos" class="btn btn--outline">Ver tratamentos</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>+10</strong> anos de experiência</li>
+          <li><strong>+5 mil</strong> pacientes atendidos</li>
+        </ul>
+      </div>
+      <div class="hero__img" aria-hidden="true">😁</div>
+    </div>
+  </section>
+
+  <!-- TRATAMENTOS -->
+  <section class="section" id="tratamentos">
+    <div class="container">
+      <h2 class="title">Nossos tratamentos</h2>
+      <p class="subtitle">Tudo o que você precisa para um sorriso saudável em um só lugar.</p>
+      <div class="cards">
+        <div class="card"><span>✨</span><h3>Clareamento</h3><p>Dentes mais brancos com segurança e resultado natural.</p></div>
+        <div class="card"><span>🦷</span><h3>Implantes</h3><p>Reposição de dentes com conforto e durabilidade.</p></div>
+        <div class="card"><span>😬</span><h3>Ortodontia</h3><p>Aparelhos fixos e alinhadores transparentes.</p></div>
+        <div class="card"><span>🧒</span><h3>Odontopediatria</h3><p>Atendimento especial e acolhedor para as crianças.</p></div>
+        <div class="card"><span>🪥</span><h3>Limpeza</h3><p>Prevenção e remoção de tártaro para manter a saúde bucal.</p></div>
+        <div class="card"><span>💎</span><h3>Lentes de contato</h3><p>Facetas finas para um sorriso harmonioso.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="section section--light" id="equipe">
+    <div class="container">
+      <h2 class="title">Nossa equipe</h2>
+      <p class="subtitle">Profissionais dedicados ao seu bem-estar.</p>
+      <div class="team">
+        <div class="member"><div class="member__photo">👩‍⚕️</div><h3>Dra. Nome Exemplo</h3><p>Ortodontia</p></div>
+        <div class="member"><div class="member__photo">👨‍⚕️</div><h3>Dr. Nome Exemplo</h3><p>Implantodontia</p></div>
+        <div class="member"><div class="member__photo">👩‍⚕️</div><h3>Dra. Nome Exemplo</h3><p>Odontopediatria</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES: <details> abre e fecha sem precisar de JavaScript -->
+  <section class="section" id="duvidas">
+    <div class="container container--narrow">
+      <h2 class="title">Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Vocês atendem convênio?</summary>
+          <p>Sim, atendemos os principais convênios odontológicos. Entre em contato para confirmar o seu.</p>
+        </details>
+        <details>
+          <summary>A primeira avaliação é paga?</summary>
+          <p>Não. A avaliação inicial é gratuita e serve para montar o seu plano de tratamento.</p>
+        </details>
+        <details>
+          <summary>Quais as formas de pagamento?</summary>
+          <p>Aceitamos Pix, cartão de débito e crédito, com parcelamento em até 12x.</p>
+        </details>
+        <details>
+          <summary>Atendem urgências?</summary>
+          <p>Sim, temos horários reservados para urgências durante a semana.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / FORMULÁRIO -->
+  <section class="section section--blue" id="contato">
+    <div class="container contact">
+      <div>
+        <h2 class="title title--left">Agende sua consulta</h2>
+        <p>Preencha o formulário e entraremos em contato para confirmar o melhor horário.</p>
+        <ul class="contact__info">
+          <li>📞 (00) 0000-0000</li>
+          <li>📍 Rua Exemplo, 789 · Sua Cidade</li>
+          <li>🕒 Seg. a sex. 8h às 19h · Sáb. 8h às 12h</li>
+        </ul>
+      </div>
+
+      <!-- novalidate: desliga a validação do navegador para usarmos a nossa (script.js) -->
+      <form class="form" id="form" novalidate>
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="telefone">Telefone / WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="tratamento">Tratamento de interesse</label>
+          <select id="tratamento" name="tratamento">
+            <option value="">Selecione...</option>
+            <option>Avaliação geral</option>
+            <option>Clareamento</option>
+            <option>Implantes</option>
+            <option>Ortodontia</option>
+            <option>Outro</option>
+          </select>
+          <small class="error"></small>
+        </div>
+        <button type="submit" class="btn btn--full">Solicitar agendamento</button>
+        <p class="form__success" id="sucesso" hidden>✅ Solicitação enviada! Entraremos em contato em breve.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© Sorriso Pleno Clínica Odontológica · Responsável técnico: CRO 00000</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
